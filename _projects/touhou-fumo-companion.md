@@ -91,3 +91,8 @@ A large part of the project is the animation asset pipeline. Starting from base 
 - [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=schermaiolo.touhou-fumo-companion)
 - [Open VSX Registry](https://open-vsx.org/extension/schermaiolo/touhou-fumo-companion)
 - [Pragtical plugins PR #47](https://github.com/pragtical/plugins/pull/47)
+- [r/touhou — Spinning Fumos inside VS Code and Pragtical](https://www.reddit.com/r/touhou/comments/1ybqjwh/spinning_fumos_inside_vs_code_and_pragtical/)
+- [r/Fumofumo — I made Fumos that live inside your code editor!](https://www.reddit.com/r/Fumofumo/comments/1ydff20/i_made_fumos_that_live_inside_your_code_editor_%E1%97%9C%CB%AC%E1%97%9C/)
+- [FumoShare — Fumos Inside Your Code Editor](https://fumoshare.com/articles/touhou-fumo-companion-fumos-inside-your-code-editor)
+- [Awesome Touhou — PR #52](https://github.com/N0zoM1z0/awesome-touhou/pull/52) *(submitted; pending review)*
+- [Awesome VS Code — PR #581](https://github.com/viatsko/awesome-vscode/pull/581) *(submitted; pending review)*
