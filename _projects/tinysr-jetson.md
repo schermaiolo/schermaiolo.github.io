@@ -97,6 +97,23 @@ The original model, paper and PyTorch implementation belong to the TinySR author
 
 Until that is clear, the repository stays focused on the porting code, conversion workflow and reproducible results rather than presenting converted checkpoints or TensorRT engines as upstream-provided artifacts.
 
+## Online presence
+
+I started sharing TinySR-Jetson with NVIDIA Jetson and GPU-computing communities, including a technical discussion, Reddit posts and a Hackster.io project write-up.
+
+### Community posts and project write-ups
+
+- [NVIDIA Developer Forums — TinySR-Jetson on Jetson Orin Nano](https://forums.developer.nvidia.com/t/tinysr-jetson-native-c-cuda-tensorrt-image-super-resolution-on-jetson-orin-nano/391220)
+- [Hackster.io — TinySR-Jetson: Super Resolution on Jetson Orin Nano](https://www.hackster.io/schermaiolo/tinysr-jetson-super-resolution-on-jetson-orin-nano-d262e6)
+- [Reddit — r/JetsonNano](https://www.reddit.com/r/JetsonNano/comments/1ydoi0f/i_ported_a_diffusionbased_superresolution_model/)
+- [Reddit — r/CUDA](https://www.reddit.com/r/CUDA/comments/1ydoi8d/i_ported_a_diffusionbased_superresolution_model/)
+
+### Open-source directory submission
+
+- [NVIDIA Jetson AI Lab — Community Projects PR #484](https://github.com/NVIDIA-AI-IOT/jetson-ai-lab/pull/484) *(submitted; awaiting review)*
+
+The Jetson AI Lab pull request includes project metadata and a thumbnail, with the local project listing and production build validated. **It has not been merged or accepted yet.**
+
 ## Links
 
 - [TinySR-Jetson](https://github.com/schermaiolo/TinySR-Jetson)
